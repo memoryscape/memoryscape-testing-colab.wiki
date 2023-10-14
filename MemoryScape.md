@@ -14,13 +14,6 @@ In the developer's personal experience, the poignant story of a beloved aunt wit
 #### What It Does
 MemoryScape allows users to select a photo, share a brief memory description, and, using generative AI (specifically DALL-E), transforms the image into a captivating VR panorama filled with the emotions of the original moment.
 
-#### How It's Built
-- **Frontend:** Vanilla HTML, CSS, and JS
-- **Backend:** Python with Flask framework
-- **Cloud Services:** Firebase Storage, Firestore
-- **AI:** OpenAI API (DALL-E)
-- **Other APIs:** Google Maps API, Panolens API
-
 #### Challenges Faced
 The development team encountered several challenges, including issues with Panolens integration, React compatibility with Panolens, frontend/backend WiFi issues, image storage, image conversion, and delays in panorama generation.
 
